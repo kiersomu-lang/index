@@ -549,7 +549,7 @@ function convert() {
   if (unique.length > 0) {
     document.getElementById("result").innerText = `✅ ${from.toUpperCase()} ${number} – ${colorName} → ${to.toUpperCase()}: ${unique.join(", ")}`;
   } else {
-    document.getElementById("result").innerText = `❌ Brak zamiennika z ${from.toUpperCase()} ${number} → ${to.toUpperCase()}`;
+    document.getElementById("result").innerText = `❌ Brak zamiennika z ${from.toUpperCase()} ${number} – ${colorName} → ${to.toUpperCase()}`;
   }
 }
   </script>
